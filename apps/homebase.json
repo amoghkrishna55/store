@@ -10,6 +10,24 @@
   "versions": [
     {
       "bundleIdentifier": "dev.amogh.Homebase",
+      "version": "1.6.4",
+      "buildVersion": "11",
+      "marketingVersion": "1.6.4",
+      "date": "2026-12-11T13:32:37Z",
+      "minOSVersion": "17.0",
+      "downloadURL": "https://github.com/amoghkrishna55/store/releases/download/homebase-v1.6.4/Homebase-1.6.4.ipa",
+      "size": 1698091,
+      "sha256": "e1b95df1da73af0924c0fac55966b69b45103c9771212a8d932d057b45d85ea5",
+      "prerelease": false,
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Homebase connects to services on your home network."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "dev.amogh.Homebase",
       "version": "1.6.3",
       "buildVersion": "10",
       "marketingVersion": "1.6.3",
